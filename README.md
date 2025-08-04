@@ -1,4 +1,4 @@
-his is a simple, responsive stopwatch built using HTML, CSS, and JavaScript. It features a sleek and minimalist design, allowing users to start, stop, and reset the timer easily.
+This is a simple, responsive stopwatch built using HTML, CSS, and JavaScript. It features a sleek and minimalist design, allowing users to start, stop, and reset the timer easily.
 
 🚀 Features
 Real-time stopwatch timer
